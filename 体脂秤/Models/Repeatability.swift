@@ -45,6 +45,10 @@ struct RepeatabilityCapture {
     private var stepOffReferenceWeight: Double?
     private var stepOffCeiling: Double?
 
+    init(member: FamilyMember) {
+        self.member = member
+    }
+
     /// Some scales never notify zero on step-off. Explicit user confirmation is
     /// an alternative boundary; discard every pending value before rearming.
     mutating func confirmStepOff() {
