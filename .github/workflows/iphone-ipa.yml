@@ -2,6 +2,11 @@ name: Build iPhone IPA
 
 on:
   workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/iphone-ipa.yml"
+      - "体脂秤/Models/Repeatability.swift"
 
 permissions:
   contents: read
